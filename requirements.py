@@ -1,0 +1,8 @@
+#opencv-python
+#numpy
+#ultralytics
+
+from ultralytics import YOLO
+
+model = YOLO("yolov8n.pt")
+print("YOLO Loaded Successfully!")
